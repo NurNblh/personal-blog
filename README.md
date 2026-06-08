@@ -34,5 +34,11 @@ https://github.com/NurNblh/personal-blog
 
 ---
 
+## 🌐 Live Website
+
+You can view the live project here:
+
+👉 https://nurnblh.github.io/personal-blog/
+
 ## 👨‍🎓 Author
 Nur Nabilah
