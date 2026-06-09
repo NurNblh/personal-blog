@@ -6,6 +6,87 @@
     <title>Contact | Nur Nabilah</title>
 
     <link rel="stylesheet" href="style.css">
+
+    <style>
+        .contact-section {
+            padding: 80px 20px;
+            display: flex;
+            justify-content: center;
+        }
+
+        .contact-content {
+            max-width: 600px;
+            text-align: center;
+        }
+
+        .contact-content h1 {
+            font-size: 32px;
+            color: #6f4e37;
+            margin-bottom: 10px;
+        }
+
+        .contact-content p {
+            color: #5a4636;
+            line-height: 1.7;
+            margin-bottom: 25px;
+        }
+
+        .contact-list {
+            text-align: left;
+            margin-top: 30px;
+        }
+
+        .contact-item {
+            padding: 12px 0;
+            border-bottom: 1px solid #e7d7c9;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            transition: 0.3s;
+        }
+
+        .contact-item:hover {
+            transform: translateX(5px);
+        }
+
+        .contact-label {
+            font-weight: bold;
+            color: #6f4e37;
+        }
+
+        .contact-value {
+            color: #4a3b2f;
+        }
+
+        .contact-value a {
+            color: #6f4e37;
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        .contact-value a:hover {
+            text-decoration: underline;
+        }
+
+        .social {
+            margin-top: 40px;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .social a {
+            text-decoration: none;
+            color: #6f4e37;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .social a:hover {
+            color: #8b5e3c;
+            transform: scale(1.1);
+        }
+    </style>
 </head>
 
 <body>
@@ -23,31 +104,42 @@
 </nav>
 
 <!-- CONTACT SECTION -->
-<section class="about-section">
+<section class="contact-section">
 
-    <div class="about-container">
+    <div class="contact-content">
 
-        <!-- TEXT -->
-        <div class="about-text">
+        <h1>Get In Touch</h1>
 
-            <h1>Contact Me</h1>
+        <p>
+            Feel free to contact me for internship opportunities, collaboration,
+            or any web development project discussions.
+        </p>
 
-            <p>
-                Feel free to reach out to me for any collaboration, internship opportunities,
-                or project discussions. I am always open to learning and new experiences.
-            </p>
+        <div class="contact-list">
 
-            <!-- CONTACT INFO -->
-            <div class="contact-box">
-
-                <p>📧 Email: <a href="mailto:nurnblhrzl@gmail.com">nurnblhrzl@gmail.com</a></p>
-
-                <p>📞 Phone: 019-6286389</p>
-
-                <p>📍 Location: Kota Bharu, Kelantan</p>
-
+            <div class="contact-item">
+                <span class="contact-label">Email</span>
+                <span class="contact-value">
+                    <a href="mailto:nurnblhrzl@gmail.com">nurnblhrzl@gmail.com</a>
+                </span>
             </div>
 
+            <div class="contact-item">
+                <span class="contact-label">Phone</span>
+                <span class="contact-value">019-6286389</span>
+            </div>
+
+            <div class="contact-item">
+                <span class="contact-label">Location</span>
+                <span class="contact-value">Kota Bharu, Kelantan</span>
+            </div>
+
+        </div>
+
+        <!-- SOCIAL -->
+        <div class="social">
+            <a href="mailto:nurnblhrzl@gmail.com">Email</a>
+            <a href="https://github.com/NurNblh/personal-blog">GitHub</a>
         </div>
 
     </div>

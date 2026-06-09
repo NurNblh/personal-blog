@@ -6,6 +6,72 @@
     <title>Blog | Nur Nabilah</title>
 
     <link rel="stylesheet" href="style.css">
+
+    <!-- simple popup style (inline supaya senang) -->
+    <style>
+        .btn-group {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .project-grid {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            flex-wrap: wrap;
+            margin-top: 30px;
+        }
+
+        .project-card {
+            width: 250px;
+            background: #fffaf5;
+            border-radius: 15px;
+            padding: 15px;
+            text-align: center;
+            box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .project-card:hover {
+            transform: translateY(-8px);
+        }
+
+        .project-card img {
+            width: 100%;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+        /* POPUP */
+        .modal {
+            display: none;
+            position: fixed;
+            top: 0; left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0,0,0,0.6);
+            justify-content: center;
+            align-items: center;
+        }
+
+        .modal-content {
+            background: white;
+            padding: 25px;
+            border-radius: 15px;
+            width: 300px;
+            text-align: center;
+        }
+
+        .close {
+            float: right;
+            cursor: pointer;
+            font-size: 20px;
+        }
+    </style>
 </head>
 
 <body>
@@ -42,64 +108,48 @@
                 improving along the way.
             </p>
 
-            <!-- BUTTONS -->
+            <!-- BUTTONS (CENTER) -->
             <div class="btn-group">
-
                 <button class="btn" onclick="showSection('projects')">Projects</button>
                 <button class="btn" onclick="showSection('skills')">Skills</button>
-
             </div>
 
-            <!-- PROJECTS CONTENT -->
+            <!-- PROJECTS -->
             <div id="projects" class="toggle-box">
 
-                <h2>My Projects</h2>
+                <h2 style="text-align:center;">My Projects</h2>
 
-                <div class="card">
+                <div class="project-grid">
 
-                    <h3>SmartNotes System (Semester 4)</h3>
+                    <!-- PROJECT 1 -->
+                    <div class="project-card" onclick="openModal('SmartNotes System','System nota menggunakan CodeIgniter 4 (CI4). Dibina menggunakan VSCode dan MVC structure untuk manage notes dengan lebih sistematik.')">
+                        <img src="images/smartnotes.jpg" alt="SmartNotes">
+                        <h3>SmartNotes System</h3>
+                    </div>
 
-                    <p>
-                        A note management system developed using CodeIgniter 4 (CI4) framework.
-                        This system allows users to create, update, and manage notes efficiently.
-                        It was developed using VSCode and integrated with MVC architecture,
-                        improving my understanding of backend development and framework structure.
-                    </p>
-
-                </div>
-
-                <div class="card">
-
-                    <h3>Intelligent Homestay Booking System (FYP)</h3>
-
-                    <p>
-                        A final year project system that allows users to book homestays easily and efficiently.
-                        The system includes features such as booking management, availability checking,
-                        and user-friendly interface. It improves automation in homestay reservations
-                        and enhances user experience in accommodation booking processes.
-                    </p>
+                    <!-- PROJECT 2 -->
+                    <div class="project-card" onclick="openModal('Intelligent Homestay System','System FYP untuk booking homestay. Ada fungsi booking management, availability check dan user interface yang mudah digunakan.')">
+                        <img src="images/homestay.jpg" alt="Homestay">
+                        <h3>Homestay System</h3>
+                    </div>
 
                 </div>
 
             </div>
 
-            <!-- SKILLS CONTENT -->
+            <!-- SKILLS -->
             <div id="skills" class="toggle-box" style="display:none;">
-
                 <h2>Skills</h2>
 
                 <div class="skills">
-
                     <span class="skill">HTML</span>
                     <span class="skill">CSS</span>
                     <span class="skill">JavaScript</span>
                     <span class="skill">PHP</span>
                     <span class="skill">MySQL</span>
-                    <span class="skill">CodeIgniter 4</span>
+                    <span class="skill">CI4</span>
                     <span class="skill">GitHub</span>
-
                 </div>
-
             </div>
 
         </div>
@@ -113,13 +163,31 @@
     <p>© 2026 Nur Nabilah. All rights reserved.</p>
 </footer>
 
+<!-- POPUP MODAL -->
+<div id="modal" class="modal" onclick="closeModal()">
+    <div class="modal-content">
+        <span class="close" onclick="closeModal()">&times;</span>
+        <h3 id="modalTitle"></h3>
+        <p id="modalDesc"></p>
+    </div>
+</div>
+
 <!-- JS -->
 <script>
 function showSection(section) {
     document.getElementById("projects").style.display = "none";
     document.getElementById("skills").style.display = "none";
-
     document.getElementById(section).style.display = "block";
+}
+
+function openModal(title, desc) {
+    document.getElementById("modal").style.display = "flex";
+    document.getElementById("modalTitle").innerText = title;
+    document.getElementById("modalDesc").innerText = desc;
+}
+
+function closeModal() {
+    document.getElementById("modal").style.display = "none";
 }
 </script>
 
