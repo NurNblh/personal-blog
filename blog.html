@@ -3,48 +3,125 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Blog</title>
+    <title>Blog | Nur Nabilah</title>
+
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
-    <!-- NAVBAR -->
-    <nav>
-        <h2>MyBlog</h2>
-        <ul>
-            <li><a href="index.html">Home</a></li>
-            <li><a href="about.html">About</a></li>
-            <li><a href="blog.html">Blog</a></li>
-            <li><a href="contact.html">Contact</a></li>
-        </ul>
-    </nav>
+<!-- NAVBAR -->
+<nav>
+    <h2>Nur Nabilah</h2>
 
-    <!-- BLOG SECTION -->
-    <div class="container">
-        <h1>My Blog Posts</h1>
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+</nav>
 
-        <div class="post">
-            <h2>My First Experience in Web Development</h2>
+<!-- BLOG SECTION -->
+<section class="about-section">
+
+    <div class="about-container">
+
+        <!-- TEXT -->
+        <div class="about-text">
+
+            <h1>My Blog</h1>
+
             <p>
-                Today I started learning HTML, CSS and JavaScript. It is very interesting and I am excited to build more projects.
+                Welcome to my blog section, where I share updates about my learning journey,
+                development experiences, and small insights from the projects I’ve worked on.
             </p>
-        </div>
 
-        <div class="post">
-            <h2>Learning Git and GitHub</h2>
             <p>
-                I learned how to use Git for version control and GitHub to store my projects online. It helps me manage my code better.
+                Here you can explore more about what I’ve been building and the skills I’ve been
+                improving along the way.
             </p>
-        </div>
 
-        <div class="post">
-            <h2>My Future Goals</h2>
-            <p>
-                I want to become a full stack developer and create useful applications that solve real-world problems.
-            </p>
+            <!-- BUTTONS -->
+            <div class="btn-group">
+
+                <button class="btn" onclick="showSection('projects')">Projects</button>
+                <button class="btn" onclick="showSection('skills')">Skills</button>
+
+            </div>
+
+            <!-- PROJECTS CONTENT -->
+            <div id="projects" class="toggle-box">
+
+                <h2>My Projects</h2>
+
+                <div class="card">
+
+                    <h3>SmartNotes System (Semester 4)</h3>
+
+                    <p>
+                        A note management system developed using CodeIgniter 4 (CI4) framework.
+                        This system allows users to create, update, and manage notes efficiently.
+                        It was developed using VSCode and integrated with MVC architecture,
+                        improving my understanding of backend development and framework structure.
+                    </p>
+
+                </div>
+
+                <div class="card">
+
+                    <h3>Intelligent Homestay Booking System (FYP)</h3>
+
+                    <p>
+                        A final year project system that allows users to book homestays easily and efficiently.
+                        The system includes features such as booking management, availability checking,
+                        and user-friendly interface. It improves automation in homestay reservations
+                        and enhances user experience in accommodation booking processes.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <!-- SKILLS CONTENT -->
+            <div id="skills" class="toggle-box" style="display:none;">
+
+                <h2>Skills</h2>
+
+                <div class="skills">
+
+                    <span class="skill">HTML</span>
+                    <span class="skill">CSS</span>
+                    <span class="skill">JavaScript</span>
+                    <span class="skill">PHP</span>
+                    <span class="skill">MySQL</span>
+                    <span class="skill">CodeIgniter 4</span>
+                    <span class="skill">GitHub</span>
+
+                </div>
+
+            </div>
+
         </div>
 
     </div>
+
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>© 2026 Nur Nabilah. All rights reserved.</p>
+</footer>
+
+<!-- JS -->
+<script>
+function showSection(section) {
+    document.getElementById("projects").style.display = "none";
+    document.getElementById("skills").style.display = "none";
+
+    document.getElementById(section).style.display = "block";
+}
+</script>
 
 </body>
 </html>
