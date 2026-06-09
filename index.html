@@ -3,57 +3,62 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Nur Nabilah | Personal Portfolio</title>
+    <title>Nur Nabilah | Portfolio</title>
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
-    <!-- NAVIGATION -->
-    <nav>
-        <h2>Nur Nabilah</h2>
+<!-- NAV -->
+<nav>
+    <h2>Nur Nabilah</h2>
 
-        <ul>
-            <li><a href="index.html">Home</a></li>
-            <li><a href="about.html">About</a></li>
-            <li><a href="blog.html">Blog</a></li>
-            <li><a href="contact.html">Contact</a></li>
-        </ul>
-    </nav>
+    <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
 
-    <!-- HERO SECTION -->
-    <section class="hero">
+    <button id="darkToggle">🌙</button>
+</nav>
 
-        <div class="hero-image">
-            <img src="images/profile.jpg" alt="Nur Nabilah">
-        </div>
+<!-- HERO -->
+<section class="hero" id="home">
+    <div class="hero-image">
+        <img src="images/profile.jpg" alt="profile">
+    </div>
 
-        <div class="hero-content">
-            <h1>Welcome to My Portfolio</h1>
+    <div class="hero-content">
+        <h1>Hi, I'm Nur Nabilah</h1>
+        <p>Future Software Developer 💻</p>
 
-            <p>
-                Hello and welcome!
-            </p>
+        <a href="#about" class="btn">Explore Me</a>
+    </div>
+</section>
 
-            <p>
-                I'm <strong>Nur Nabilah</strong>, and this portfolio is a collection
-                of my projects, achievements, and experiences.
-            </p>
+<!-- ABOUT -->
+<section class="about" id="about">
+    <h2>About Me</h2>
 
-            <p>
-                Feel free to explore my work and learn more about my
-                journey, interests, and skills.
-            </p>
+    <p>
+        I'm a Computer Science student passionate about web development,
+        UI design, and building modern applications.
+    </p>
 
-            <p>
-                Thank you for visiting!
-            </p>
+    <div class="skills">
+        <div class="card">HTML</div>
+        <div class="card">CSS</div>
+        <div class="card">JavaScript</div>
+        <div class="card">GitHub</div>
+    </div>
+</section>
 
-            <a href="about.html" class="btn">
-                Discover More
-            </a>
-        </div>
+<!-- CONTACT -->
+<section class="contact" id="contact">
+    <h2>Contact Me</h2>
+    <p>Email: yourname@email.com</p>
+</section>
 
-    </section>
 <script src="script.js"></script>
 </body>
 </html>

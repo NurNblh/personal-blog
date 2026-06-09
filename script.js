@@ -1,13 +1,22 @@
-// Smooth greeting console (testing JS jalan)
-console.log("Welcome to my cute portfolio 🍪");
+// DARK MODE TOGGLE
+const toggle = document.getElementById("darkToggle");
 
-// Button click effect (optional)
-document.addEventListener("DOMContentLoaded", function () {
-    const btn = document.querySelector(".btn");
+toggle.addEventListener("click", () => {
+    document.body.classList.toggle("dark");
+});
 
-    if (btn) {
-        btn.addEventListener("click", function () {
-            alert("Thanks for visiting 💖");
-        });
-    }
+// SCROLL ANIMATION
+const sections = document.querySelectorAll("section");
+
+window.addEventListener("scroll", () => {
+    sections.forEach(sec => {
+        const top = window.scrollY;
+        const offset = sec.offsetTop - 300;
+
+        if (top > offset) {
+            sec.style.opacity = 1;
+            sec.style.transform = "translateY(0)";
+            sec.style.transition = "0.6s ease";
+        }
+    });
 });
